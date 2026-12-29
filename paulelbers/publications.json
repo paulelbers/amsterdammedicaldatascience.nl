@@ -1,11 +1,115 @@
 {
- "collected": "2026-12-01",
+ "collected": "2026-12-29",
  "query": {
   "pubmed": "Elbers p AND 1994:3000[dp]",
   "arxiv": "au:\"Paul Elbers\""
  },
- "pubmed_records": 253,
+ "pubmed_records": 256,
  "works": [
+  {
+   "id": "pmid:42713963",
+   "kind": "Article",
+   "year": 2027,
+   "sort": "2027-01-01",
+   "authors": [
+    "Vistisen ST",
+    "Novotny ME",
+    "Mukkamala R",
+    "Enevoldsen J",
+    "Jacquet-Lagrèze M",
+    "Elbers P"
+   ],
+   "consortium": false,
+   "title": "Associations between Reduction of Hypotension and Treatment Intensity in Hypotension Prediction Index Trials.",
+   "venue": "Anesthesiology",
+   "volume": "146",
+   "issue": "1",
+   "pages": "120–129",
+   "doi": "10.1097/ALN.0000000000006367",
+   "pmid": "42713963"
+  },
+  {
+   "id": "arxiv:2612.05255",
+   "kind": "Preprint",
+   "year": 2026,
+   "sort": "2026-12-03",
+   "authors": [
+    "Tirler P",
+    "Elbers P",
+    "Rockenschaub P"
+   ],
+   "consortium": false,
+   "title": "ETHOS-flex: Autoregressive Generation of Irregular, Mixed-Type Clinical Event Sequences",
+   "venue": "arXiv",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "",
+   "arxiv": "2612.05255"
+  },
+  {
+   "id": "pmid:43201311",
+   "kind": "Article",
+   "year": 2026,
+   "sort": "2026-12-02",
+   "authors": [
+    "Vančura M",
+    "Waldauf P",
+    "Slot SAS",
+    "Krbec M",
+    "Giosa L",
+    "Zadek F",
+    "Tuinman PR",
+    "Elbers P",
+    "Duska F",
+    "Heldeweg MLA"
+   ],
+   "consortium": false,
+   "title": "Determinants of free calcium fraction in critically ill patients: a large-scale physicochemical validation.",
+   "venue": "Front Med (Lausanne)",
+   "volume": "13",
+   "issue": "",
+   "pages": "1940946",
+   "doi": "10.3389/fmed.2026.1940946",
+   "pmid": "43201311"
+  },
+  {
+   "id": "pmid:43117947",
+   "kind": "Article",
+   "year": 2026,
+   "sort": "2026-12-01",
+   "authors": [
+    "Lijović L",
+    "Elbers P"
+   ],
+   "consortium": false,
+   "title": "The authors reply.",
+   "venue": "Crit Care Med",
+   "volume": "54",
+   "issue": "12",
+   "pages": "3410–3411",
+   "doi": "10.1097/CCM.0000000000007402",
+   "pmid": "43117947"
+  },
+  {
+   "id": "pmid:43117363",
+   "kind": "Editorial",
+   "year": 2026,
+   "sort": "2026-12-01",
+   "authors": [
+    "Giemsa M",
+    "van Genderen ME",
+    "Jung C"
+   ],
+   "consortium": true,
+   "title": "European ICU data space-a federated, living and scalable European ICU ecosystem.",
+   "venue": "Intensive Care Med",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1007/s00134-026-08642-9",
+   "pmid": "43117363"
+  },
   {
    "id": "pmid:42888143",
    "kind": "Article",
@@ -30,6 +134,28 @@
    "pages": "1790–1797",
    "doi": "10.1016/j.bja.2026.09.015",
    "pmid": "42888143"
+  },
+  {
+   "id": "pmid:42778209",
+   "kind": "Article",
+   "year": 2026,
+   "sort": "2026-12-01",
+   "authors": [
+    "Reuland MC",
+    "Raasveld SJ",
+    "Dongelmans DA",
+    "Elbers PWG",
+    "Müller MCA",
+    "Vlaar APJ"
+   ],
+   "consortium": false,
+   "title": "Hemorrhagic shock in intensive care: Variation in blood product administration during resuscitation.",
+   "venue": "Vox Sang",
+   "volume": "121",
+   "issue": "12",
+   "pages": "1922–1931",
+   "doi": "10.1111/vox.70380",
+   "pmid": "42778209"
   },
   {
    "id": "pmid:43102777",
@@ -133,50 +259,6 @@
    "pages": "100170",
    "doi": "10.1016/j.aicoj.2026.100170",
    "pmid": "42890502"
-  },
-  {
-   "id": "pmid:42778209",
-   "kind": "Article",
-   "year": 2026,
-   "sort": "2026-09-23",
-   "authors": [
-    "Reuland MC",
-    "Raasveld SJ",
-    "Dongelmans DA",
-    "Elbers PWG",
-    "Müller MCA",
-    "Vlaar APJ"
-   ],
-   "consortium": false,
-   "title": "Hemorrhagic shock in intensive care: Variation in blood product administration during resuscitation.",
-   "venue": "Vox Sang",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1111/vox.70380",
-   "pmid": "42778209"
-  },
-  {
-   "id": "pmid:42713963",
-   "kind": "Article",
-   "year": 2026,
-   "sort": "2026-09-09",
-   "authors": [
-    "Vistisen ST",
-    "Novotny ME",
-    "Mukkamala R",
-    "Enevoldsen J",
-    "Jacquet-Lagreze M",
-    "Elbers P"
-   ],
-   "consortium": false,
-   "title": "Associations between reduction of hypotension and treatment intensity in hypotension prediction index studies.",
-   "venue": "Anesthesiology",
-   "volume": "",
-   "issue": "",
-   "pages": "",
-   "doi": "10.1097/ALN.0000000000006367",
-   "pmid": "42713963"
   },
   {
    "id": "pmid:42664683",
