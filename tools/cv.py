@@ -384,7 +384,7 @@ def build() -> str:
 
     in_pubmed = [w for w in works if w.get("pmid")]
     first_or_last = sum(1 for w in in_pubmed if not w["consortium"] and (MINE.match(w["authors"][0]) or MINE.match(w["authors"][-1])))
-    corrections = collected.get("pubmed_records", len(in_pubmed)) - len(in_pubmed)
+    records = collected.get("pubmed_records", len(in_pubmed))  # what the PubMed link shows
     h = profile["h_index"]
 
     selected = selected_works(profile, works)
@@ -551,7 +551,7 @@ summary:focus-visible {{ outline: 3px solid var(--accent); outline-offset: 3px; 
       </div>
     </div>
     <dl class="figures three">
-      <div><dt>papers in PubMed{f" ({len(in_pubmed) + corrections} records, {corrections} of them corrections)" if corrections else ""}</dt><dd>{len(in_pubmed)}</dd></div>
+      <div><dt>records in PubMed</dt><dd>{records}</dd></div>
       <div><dt>of them as first or last author</dt><dd>{first_or_last}</dd></div>
       <div><dt>h-index, {html.escape(h["source"])}, {month(h["checked"])}</dt><dd>{h["value"]}</dd></div>
     </dl>
@@ -640,7 +640,7 @@ def short() -> str:
     cut = profile.get("print", {})
     h = profile["h_index"]
     in_pubmed = [w for w in works if w.get("pmid")]
-    figures = [(str(len(in_pubmed)), "papers in PubMed"),
+    figures = [(str(collected.get("pubmed_records", len(in_pubmed))), "records in PubMed"),
                (str(h["value"]), f'h-index, {h["source"]}, {month(h["checked"])}')]
     figures += [(f["value"], f["label"]) for f in cut.get("figures", [])]
     figure_html = "".join(f"<div><b>{html.escape(v)}</b><span>{html.escape(l)}</span></div>" for v, l in figures)
