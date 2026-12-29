@@ -62,8 +62,7 @@ earlier = [
 
 # Boards, committees, editorial boards. All unpaid.
 roles = [
-  { title = "Editorial boards", where = "Critical Care; JAMA AI" },
-  { title = "Advisory board", where = "Intensive Care Medicine Experimental" },
+  { title = "Associate Editor, JAMA AI", where = "[JAMA Network](https://jama-ai.com). Also editorial board of Critical Care and advisory board of Intensive Care Medicine Experimental", when = "2026–" },
   { title = "Organizer", where = "ESICM Critical Care Datathon (eight editions); World Summit on Reinforcement Learning for Health" },
   { title = "Conference committee", where = "[Intensive Care Innovation 2026](https://www.esicm.org/events/intensive-care-innovation-forum2026/), ESICM, Amsterdam", when = "2026" },
   { title = "Member, Science and Innovation Committee; chair, Innovation Agenda Task Force", where = "Dutch Society of Intensive Care (NVIC)" },
