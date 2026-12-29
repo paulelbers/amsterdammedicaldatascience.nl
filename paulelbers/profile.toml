@@ -90,6 +90,7 @@ education = [
 ]
 
 prizes = [
+  { title = "Dutch Data Prize, Life Sciences & Health", where = "Research Data Netherlands (RDNL), for AmsterdamUMCdb v1.0.2", when = "2026" },
   { title = "Best thesis award", where = "Netherlands Society of Anesthesiology (NVA)", when = "2010" },
 ]
 
